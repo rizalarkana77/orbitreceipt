@@ -1,0 +1,38 @@
+{
+  "network": "testnet",
+  "invoice": {
+    "id": "INV-2026-001",
+    "item": "Design commission",
+    "totalXlm": "10",
+    "currency": "XLM"
+  },
+  "recipients": [
+    {
+      "name": "creator",
+      "address": "GBQSR3CX4QF5CWP4T5DF5JMZMC2BK2HMSSYBFZZLOP6P7NABKDJSCKOO",
+      "shareBps": 7000
+    },
+    {
+      "name": "platform",
+      "address": "GC63ZWFNGGFFRAZQL26AS7PNBLD54EDG4IRZFF6M75PFEHXSZR4OTXEQ",
+      "shareBps": 3000
+    }
+  ],
+  "payer": "GA3TGBQ5TNEFSERCCHIQAK2OEATRZC56CYMW5WCQ2J62B7QQNC4BL4FW",
+  "hash": "741d62fe6dcd2a23f9d9b9883230956c5b9284b84e61a9dc7ddc5e9d3161155a",
+  "ledger": 6451070,
+  "amounts": [
+    "7",
+    "3"
+  ],
+  "memoHash": "345fecbd17d9247ab8b5cfa415c65bc91c9099d47cd3d4f9001807899ae96cef",
+  "verify": {
+    "successful": true,
+    "ledger": 6451070,
+    "legsOk": true,
+    "memoOk": true,
+    "payments": 2
+  },
+  "at": "2026-12-26T09:57:13.203Z",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/741d62fe6dcd2a23f9d9b9883230956c5b9284b84e61a9dc7ddc5e9d3161155a"
+}
